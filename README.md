@@ -12,7 +12,6 @@
 [Funcionalidades](#-funcionalidades) •
 [Tecnologias](#-tecnologias) •
 [Instalação](#️-instalação) •
-[Uso](#-uso) •
 [API](#-api) •
 [Documentação](#-documentação) •
 [Licença](#-licença)
@@ -204,42 +203,6 @@ npm run dev
 
 ---
 
-## 🎮 Uso
-
-### URLs de Acesso
-
-| Serviço | URL | Descrição |
-|---------|-----|-----------|
-| **Frontend** | http://localhost:3000 | Interface web |
-| **API** | http://localhost:3001 | Backend REST |
-| **Swagger** | http://localhost:3001/api/docs | Documentação API |
-| **Prisma Studio** | http://localhost:5555 | Interface do banco |
-
-### Credenciais de Teste (após seed)
-
-**Dono do Negócio:**
-- Email: `admin@rbbarber.com`
-- Senha: `123456`
-
-**Cliente:**
-- Email: `cliente@teste.com`
-
-### Fluxo de Uso
-
-1. **Dono do Negócio:**
-   - Acesse `http://localhost:3000/login`
-   - Faça login com as credenciais
-   - Configure serviços, horários e veja agendamentos
-   - Copie o link de agendamento para compartilhar
-
-2. **Cliente:**
-   - Acesse o link compartilhado (ex: `http://localhost:3000/agendar/rbbarber`)
-   - Faça login ou crie uma conta
-   - Escolha o serviço, data e horário
-   - Confirme o agendamento
-
----
-
 ## 📡 API
 
 ### Endpoints Principais
@@ -365,18 +328,6 @@ npm run lint          # Verifica código
 
 ---
 
-## 🤝 Contribuindo
-
-Contribuições são bem-vindas! Para contribuir:
-
-1. Faça um Fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
----
-
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
@@ -415,20 +366,10 @@ SOFTWARE.
 
 ---
 
-## 🙏 Agradecimentos
-
-- [NestJS](https://nestjs.com/) - Framework backend
-- [Next.js](https://nextjs.org/) - Framework frontend
-- [Prisma](https://www.prisma.io/) - ORM
-- [TailwindCSS](https://tailwindcss.com/) - Estilização
-- [Radix UI](https://www.radix-ui.com/) - Componentes
-
----
-
 <div align="center">
 
 **⭐ Se este projeto te ajudou, considere dar uma estrela!**
 
-Made with ❤️ by [Ryan Teodoro](https://github.com/RyanTeodoro2005)
+Feito Por [Ryan Teodoro](https://github.com/RyanTeodoro2005)
 
 </div>
