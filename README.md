@@ -2,24 +2,19 @@
 
 # 📅 Plataforma de Agendamento Multi-Tenant
 
-### Sistema SaaS completo para gestão de agendamentos
+![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![License](https://img.shields.io/badge/license-MIT-green.svg)
+![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue.svg)
 
-[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![NestJS](https://img.shields.io/badge/NestJS-10-red?style=for-the-badge&logo=nestjs)](https://nestjs.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue?style=for-the-badge&logo=postgresql)](https://www.postgresql.org/)
-[![Prisma](https://img.shields.io/badge/Prisma-5-2D3748?style=for-the-badge&logo=prisma)](https://www.prisma.io/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind-3-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-
-<p align="center">
-  <strong>Uma solução moderna e escalável para empresas de serviços gerenciarem seus agendamentos de forma eficiente.</strong>
-</p>
+**Sistema completo de agendamento online com arquitetura multi-tenant, permitindo que múltiplas empresas utilizem a mesma plataforma de forma totalmente isolada.**
 
 [Funcionalidades](#-funcionalidades) •
 [Tecnologias](#-tecnologias) •
-[Instalação](#-instalação) •
-[Uso](#-como-usar) •
-[API](#-documentação-da-api) •
+[Instalação](#️-instalação) •
+[Uso](#-uso) •
+[API](#-api) •
+[Documentação](#-documentação) •
 [Licença](#-licença)
 
 </div>
@@ -28,291 +23,321 @@
 
 ## 📋 Sobre o Projeto
 
-A **Plataforma de Agendamento Multi-Tenant** é um sistema SaaS (Software as a Service) desenvolvido para atender empresas de pequeno e médio porte que trabalham com agendamento de serviços, como:
+A **Plataforma de Agendamento Multi-Tenant** é uma solução SaaS completa para gerenciamento de agendamentos. Cada empresa (tenant) possui seu próprio ambiente isolado com:
 
-- 💈 **Barbearias e Salões de Beleza**
-- 🏥 **Clínicas e Consultórios**
-- 🧘 **Estúdios de Yoga e Pilates**
-- 👨‍💼 **Consultores e Profissionais Liberais**
-- 🐕 **Pet Shops e Veterinárias**
-- 🚗 **Oficinas e Lava-Rápidos**
+- ✅ Serviços personalizados
+- ✅ Clientes próprios
+- ✅ Configurações independentes
+- ✅ Link único de agendamento
+- ✅ Dashboard administrativo completo
 
-### 🎯 Objetivo
+### 🎯 Casos de Uso
 
-Fornecer uma solução completa e moderna que permita:
-- **Donos de negócios**: Gerenciar serviços, horários, clientes e agendamentos em um único lugar
-- **Clientes**: Agendar serviços de forma rápida e intuitiva através de um link personalizado
+- **Barbearias e Salões de Beleza**
+- **Clínicas e Consultórios**
+- **Estúdios de Tatuagem**
+- **Personal Trainers**
+- **Qualquer negócio que trabalhe com agendamentos**
 
 ---
 
 ## ✨ Funcionalidades
 
-### Para Donos de Negócios (Dashboard)
+### Para o Dono do Negócio (Dashboard)
+- 📊 **Dashboard Completo** - Visão geral do negócio com métricas
+- 📅 **Gestão de Agendamentos** - Visualizar, criar, editar e cancelar
+- 🛠️ **Serviços** - Cadastrar serviços com duração e preço
+- 👥 **Clientes** - Base de clientes com histórico
+- ⏰ **Horários** - Configurar dias e horários de funcionamento
+- 🔗 **Link Único** - Link personalizado para clientes agendarem
+- 🌙 **Tema Claro/Escuro** - Interface adaptável
 
-| Funcionalidade | Descrição |
-|----------------|-----------|
-| 📊 **Dashboard Completo** | Visão geral do negócio com métricas e estatísticas |
-| 📅 **Gestão de Agendamentos** | Visualize, crie e gerencie todos os agendamentos |
-| 🛠️ **Cadastro de Serviços** | Configure serviços com nome, duração, preço e cor |
-| ⏰ **Horários de Funcionamento** | Defina horários de trabalho para cada dia da semana |
-| 👥 **Base de Clientes** | Histórico completo de todos os clientes |
-| 🔗 **Link Personalizado** | URL única para compartilhar com clientes (ex: `/agendar/minha-empresa`) |
-| ⚙️ **Configurações Avançadas** | Antecedência mínima/máxima, intervalo entre agendamentos |
-| 📧 **Notificações por Email** | Confirmação e lembretes automáticos |
-| 🌙 **Tema Claro/Escuro** | Interface adaptável às preferências do usuário |
-
-### Para Clientes (Área do Cliente)
-
-| Funcionalidade | Descrição |
-|----------------|-----------|
-| 🔐 **Login Simplificado** | Acesso rápido apenas com email |
-| 📱 **Agendamento Intuitivo** | Processo em 3 etapas: Serviço → Data/Hora → Confirmação |
-| 📋 **Meus Agendamentos** | Visualize agendamentos futuros e histórico |
-| ❌ **Cancelamento** | Cancele agendamentos quando necessário |
-| 🔄 **Reagendamento** | Agende novamente com facilidade |
+### Para o Cliente
+- 🔐 **Área do Cliente** - Login e cadastro próprio
+- 📱 **Agendamento Online** - Interface intuitiva e responsiva
+- 📋 **Meus Agendamentos** - Histórico e próximos agendamentos
+- ❌ **Cancelamento** - Cancelar agendamentos facilmente
+- 🔄 **Reagendamento** - Remarcar horários
 
 ### Recursos Técnicos
-
-- ✅ **Multi-tenancy** com isolamento total de dados entre empresas
-- ✅ **Prevenção de conflitos** de horários em tempo real
-- ✅ **Suporte a múltiplos fusos horários**
-- ✅ **API RESTful** documentada com Swagger
-- ✅ **Filas assíncronas** para processamento de emails
-- ✅ **Integração com Google Calendar** (bidirecional)
-- ✅ **Design Responsivo** para desktop e mobile
+- 🏢 **Multi-Tenancy** - Isolamento completo entre empresas
+- 🌍 **Timezone** - Suporte a diferentes fusos horários
+- 📧 **Notificações** - Sistema de emails (Resend)
+- 📆 **Google Calendar** - Integração para sincronização
+- 🔒 **Autenticação JWT** - Segurança robusta
+- 📱 **Responsivo** - Funciona em qualquer dispositivo
 
 ---
 
-## 🛠️ Tecnologias
+## 🚀 Tecnologias
 
-### Frontend
-
-| Tecnologia | Versão | Descrição |
-|------------|--------|-----------|
-| [Next.js](https://nextjs.org/) | 14.x | Framework React com SSR e App Router |
-| [React](https://react.dev/) | 18.x | Biblioteca para interfaces de usuário |
-| [TypeScript](https://www.typescriptlang.org/) | 5.x | Superset JavaScript com tipagem estática |
-| [Tailwind CSS](https://tailwindcss.com/) | 3.x | Framework CSS utilitário |
-| [Lucide React](https://lucide.dev/) | - | Biblioteca de ícones |
-
-### Backend
+### Backend (API)
 
 | Tecnologia | Versão | Descrição |
 |------------|--------|-----------|
-| [NestJS](https://nestjs.com/) | 10.x | Framework Node.js para APIs escaláveis |
-| [Prisma](https://www.prisma.io/) | 5.x | ORM moderno para TypeScript |
-| [PostgreSQL](https://www.postgresql.org/) | 15.x | Banco de dados relacional |
-| [Redis](https://redis.io/) | 7.x | Cache e filas de mensagens |
-| [BullMQ](https://docs.bullmq.io/) | - | Gerenciamento de filas |
+| **NestJS** | 10.3 | Framework Node.js progressivo |
+| **Prisma** | 5.8 | ORM moderno para TypeScript |
+| **SQLite** | 3 | Banco de dados (desenvolvimento) |
+| **JWT** | - | Autenticação segura |
+| **Redis** | - | Cache e filas (BullMQ) |
+| **Swagger** | 7.2 | Documentação da API |
+
+### Frontend (Web)
+
+| Tecnologia | Versão | Descrição |
+|------------|--------|-----------|
+| **Next.js** | 14.1 | Framework React full-stack |
+| **React** | 18.2 | Biblioteca UI |
+| **TypeScript** | 5.3 | Tipagem estática |
+| **TailwindCSS** | 3.4 | Framework CSS utilitário |
+| **Radix UI** | - | Componentes acessíveis |
 
 ### Ferramentas e Infraestrutura
 
 | Tecnologia | Descrição |
 |------------|-----------|
-| [Docker](https://www.docker.com/) | Containerização |
-| [Docker Compose](https://docs.docker.com/compose/) | Orquestração de containers |
-| [Swagger](https://swagger.io/) | Documentação da API |
-| [Resend](https://resend.com/) | Serviço de envio de emails |
-| [JWT](https://jwt.io/) | Autenticação via tokens |
+| **Turborepo** | Monorepo build system |
+| **Docker** | Containerização |
+| **npm** | Gerenciador de pacotes |
 
 ---
 
-## 📁 Estrutura do Projeto
+## 📦 Estrutura do Projeto
 
 ```
 plataforma-agendamento/
-├── 📂 apps/
-│   ├── 📂 api/                    # Backend NestJS
-│   │   ├── src/
-│   │   │   ├── auth/              # Autenticação JWT
-│   │   │   ├── tenants/           # Gestão de empresas
-│   │   │   ├── services/          # Serviços oferecidos
-│   │   │   ├── appointments/      # Agendamentos
-│   │   │   ├── customers/         # Clientes
-│   │   │   ├── availability/      # Disponibilidade de horários
-│   │   │   ├── business-hours/    # Horários de funcionamento
-│   │   │   ├── notifications/     # Sistema de notificações
-│   │   │   └── prisma/            # Configuração do Prisma
-│   │   └── prisma/
-│   │       └── schema.prisma      # Schema do banco de dados
+├── 📁 apps/
+│   ├── 📁 api/                    # Backend NestJS
+│   │   ├── 📁 prisma/             # Schema e migrations
+│   │   └── 📁 src/
+│   │       ├── 📁 appointments/   # Módulo de agendamentos
+│   │       ├── 📁 auth/           # Autenticação
+│   │       ├── 📁 availability/   # Disponibilidade
+│   │       ├── 📁 customers/      # Clientes
+│   │       ├── 📁 services/       # Serviços
+│   │       ├── 📁 tenants/        # Multi-tenancy
+│   │       └── 📁 users/          # Usuários
 │   │
-│   └── 📂 web/                    # Frontend Next.js
-│       ├── app/
-│       │   ├── (auth)/            # Páginas de autenticação
-│       │   ├── dashboard/         # Área do dono do serviço
-│       │   ├── cliente/           # Área do cliente
-│       │   └── agendar/           # Página pública de agendamento
-│       ├── components/            # Componentes reutilizáveis
-│       └── contexts/              # Contextos React (tema, etc.)
+│   └── 📁 web/                    # Frontend Next.js
+│       ├── 📁 app/
+│       │   ├── 📁 dashboard/      # Área do dono
+│       │   ├── 📁 cliente/        # Área do cliente
+│       │   └── 📁 agendar/        # Página de agendamento
+│       ├── 📁 components/         # Componentes React
+│       └── 📁 contexts/           # Contextos (Theme, etc)
 │
-├── 📂 packages/
-│   └── 📂 shared/                 # Tipos e utilitários compartilhados
-│
-├── 📂 docs/                       # Documentação técnica
-│   ├── 01-ARCHITECTURE.md
-│   ├── 02-DATABASE-MULTITENANCY.md
-│   ├── 03-CALENDAR-TIMEZONE.md
-│   ├── 04-NOTIFICATIONS.md
-│   ├── 05-METRICS-DASHBOARD.md
-│   ├── 06-GOOGLE-CALENDAR.md
-│   ├── 07-VALIDATIONS-EDGE-CASES.md
-│   └── 08-ENVIRONMENT-CONFIG.md
-│
+├── 📁 docs/                       # Documentação técnica
+├── 📁 packages/                   # Pacotes compartilhados
 ├── 📄 docker-compose.yml          # Configuração Docker
-├── 📄 package.json                # Dependências do monorepo
-└── 📄 README.md                   # Este arquivo
+├── 📄 turbo.json                  # Configuração Turborepo
+└── 📄 package.json                # Dependências raiz
 ```
 
 ---
 
-## 🚀 Instalação
+## 🛠️ Instalação
 
 ### Pré-requisitos
 
-Certifique-se de ter instalado em sua máquina:
-
-- **Node.js** 18.x ou superior ([Download](https://nodejs.org/))
-- **Docker** e **Docker Compose** ([Download](https://www.docker.com/))
-- **Git** ([Download](https://git-scm.com/))
+- **Node.js** 18.0 ou superior
+- **npm** ou **yarn**
+- **Docker** (opcional, para Redis)
 
 ### Passo a Passo
 
-#### 1. Clone o repositório
-
+1. **Clone o repositório**
 ```bash
 git clone https://github.com/RyanTeodoro2005/Plataforma-de-Agendamento-Multi-Tenant.git
 cd Plataforma-de-Agendamento-Multi-Tenant
 ```
 
-#### 2. Instale as dependências
-
+2. **Instale as dependências**
 ```bash
 npm install
 ```
 
-#### 3. Configure as variáveis de ambiente
+3. **Configure as variáveis de ambiente**
 
-```bash
-# Copie os arquivos de exemplo
-cp apps/api/.env.example apps/api/.env
-cp apps/web/.env.example apps/web/.env
-```
-
-Edite os arquivos `.env` conforme necessário:
-
-**apps/api/.env:**
+Crie o arquivo `apps/api/.env`:
 ```env
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/agendamento"
+# Database
+DATABASE_URL="file:./dev.db"
+
+# JWT
 JWT_SECRET="sua-chave-secreta-aqui"
-REDIS_HOST=localhost
-REDIS_PORT=6379
-RESEND_API_KEY="sua-api-key-resend"
+
+# Server
+PORT=3001
+
+# Email (Resend)
+RESEND_API_KEY="sua-api-key"
+EMAIL_FROM="noreply@seudominio.com"
+
+# Google Calendar (opcional)
+GOOGLE_CLIENT_ID="seu-client-id"
+GOOGLE_CLIENT_SECRET="seu-client-secret"
+GOOGLE_REDIRECT_URI="http://localhost:3001/api/google-calendar/callback"
 ```
 
-**apps/web/.env:**
+Crie o arquivo `apps/web/.env`:
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:3001
 ```
 
-#### 4. Inicie os serviços com Docker
-
+4. **Configure o banco de dados**
 ```bash
-docker-compose up -d
-```
-
-Isso irá iniciar:
-- PostgreSQL na porta 5432
-- Redis na porta 6379
-
-#### 5. Configure o banco de dados
-
-```bash
-# Gerar o cliente Prisma
+# Gerar cliente Prisma
 npm run db:generate
 
-# Executar as migrations
-npm run db:migrate
+# Criar tabelas
+npm run db:push
 
-# (Opcional) Visualizar o banco com Prisma Studio
-npm run db:studio
+# Popular com dados de exemplo
+npm run db:seed
 ```
 
-#### 6. Inicie a aplicação
-
+5. **Inicie o projeto**
 ```bash
-# Iniciar em modo desenvolvimento (API + Web)
+# Iniciar API e Web simultaneamente
 npm run dev
 ```
 
 ---
 
-## 💻 Como Usar
+## 🎮 Uso
 
-### Acessando a Aplicação
+### URLs de Acesso
 
 | Serviço | URL | Descrição |
 |---------|-----|-----------|
 | **Frontend** | http://localhost:3000 | Interface web |
 | **API** | http://localhost:3001 | Backend REST |
-| **Swagger** | http://localhost:3001/docs | Documentação da API |
+| **Swagger** | http://localhost:3001/api/docs | Documentação API |
 | **Prisma Studio** | http://localhost:5555 | Interface do banco |
 
-### Fluxo do Dono do Serviço
+### Credenciais de Teste (após seed)
 
-1. **Cadastro**: Acesse `/register` e crie sua conta informando dados da empresa
-2. **Login**: Acesse `/login` com seu email e senha
-3. **Dashboard**: Configure seus serviços, horários e visualize agendamentos
-4. **Compartilhe**: Copie seu link único e envie para seus clientes
+**Dono do Negócio:**
+- Email: `admin@rbbarber.com`
+- Senha: `123456`
 
-### Fluxo do Cliente
+**Cliente:**
+- Email: `cliente@teste.com`
 
-1. **Acesse o Link**: O cliente recebe o link do estabelecimento (ex: `/agendar/barbearia-joao`)
-2. **Login/Cadastro**: Faz login ou cria conta com email
-3. **Home**: Visualiza seus agendamentos e clica em "Agendar Agora"
-4. **Agendamento**: Escolhe serviço → data → horário → confirma
-5. **Confirmação**: Recebe confirmação por email
+### Fluxo de Uso
+
+1. **Dono do Negócio:**
+   - Acesse `http://localhost:3000/login`
+   - Faça login com as credenciais
+   - Configure serviços, horários e veja agendamentos
+   - Copie o link de agendamento para compartilhar
+
+2. **Cliente:**
+   - Acesse o link compartilhado (ex: `http://localhost:3000/agendar/rbbarber`)
+   - Faça login ou crie uma conta
+   - Escolha o serviço, data e horário
+   - Confirme o agendamento
 
 ---
 
-## 📚 Documentação da API
+## 📡 API
 
-A API está documentada com Swagger e pode ser acessada em:
-
-```
-http://localhost:3001/docs
-```
-
-### Principais Endpoints
+### Endpoints Principais
 
 #### Autenticação
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| POST | `/api/auth/register` | Registrar novo dono de serviço |
-| POST | `/api/auth/login` | Login do dono de serviço |
-| POST | `/api/customers/auth/register` | Registrar cliente |
-| POST | `/api/customers/auth/login` | Login do cliente |
-
-#### Serviços
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| GET | `/api/services` | Listar serviços |
-| POST | `/api/services` | Criar serviço |
-| PATCH | `/api/services/:id` | Atualizar serviço |
-| DELETE | `/api/services/:id` | Remover serviço |
+```
+POST /api/auth/login              # Login do dono
+POST /api/auth/register           # Registro de novo tenant
+POST /api/customers/auth/login    # Login do cliente
+POST /api/customers/auth/register # Registro do cliente
+```
 
 #### Agendamentos
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| GET | `/api/appointments` | Listar agendamentos |
-| POST | `/api/appointments/public/:slug` | Criar agendamento (público) |
-| PATCH | `/api/appointments/:id/status` | Atualizar status |
+```
+GET    /api/appointments          # Listar agendamentos
+POST   /api/appointments          # Criar agendamento
+GET    /api/appointments/:id      # Buscar agendamento
+PATCH  /api/appointments/:id      # Atualizar agendamento
+DELETE /api/appointments/:id      # Cancelar agendamento
+```
+
+#### Serviços
+```
+GET    /api/services              # Listar serviços
+POST   /api/services              # Criar serviço
+PATCH  /api/services/:id          # Atualizar serviço
+DELETE /api/services/:id          # Remover serviço
+```
 
 #### Disponibilidade
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| GET | `/api/availability/slots/:slug` | Buscar horários disponíveis |
-| GET | `/api/business-hours` | Horários de funcionamento |
-| PUT | `/api/business-hours` | Atualizar horários |
+```
+GET /api/availability/slots/:slug # Horários disponíveis
+GET /api/business-hours           # Horários de funcionamento
+PUT /api/business-hours           # Atualizar horários
+```
+
+### Documentação Completa
+
+Acesse `http://localhost:3001/api/docs` para a documentação interativa do Swagger.
+
+---
+
+## 📚 Documentação
+
+A pasta `/docs` contém documentação técnica detalhada:
+
+| Documento | Descrição |
+|-----------|-----------|
+| [01-ARCHITECTURE.md](docs/01-ARCHITECTURE.md) | Arquitetura do sistema |
+| [02-DATABASE-MULTITENANCY.md](docs/02-DATABASE-MULTITENANCY.md) | Modelo de dados e multi-tenancy |
+| [03-CALENDAR-TIMEZONE.md](docs/03-CALENDAR-TIMEZONE.md) | Calendário e fusos horários |
+| [04-NOTIFICATIONS.md](docs/04-NOTIFICATIONS.md) | Sistema de notificações |
+| [05-METRICS-DASHBOARD.md](docs/05-METRICS-DASHBOARD.md) | Métricas e dashboard |
+| [06-GOOGLE-CALENDAR.md](docs/06-GOOGLE-CALENDAR.md) | Integração Google Calendar |
+| [07-VALIDATIONS-EDGE-CASES.md](docs/07-VALIDATIONS-EDGE-CASES.md) | Validações e casos especiais |
+| [08-ENVIRONMENT-CONFIG.md](docs/08-ENVIRONMENT-CONFIG.md) | Configuração de ambiente |
+
+---
+
+## 🗄️ Modelo de Dados
+
+```
+┌─────────────┐       ┌─────────────┐       ┌─────────────┐
+│   Tenant    │──────<│    User     │       │  Customer   │
+│  (Empresa)  │       │ (Funcionário)│       │  (Cliente)  │
+└─────────────┘       └─────────────┘       └─────────────┘
+       │                     │                     │
+       │                     └──────────┬──────────┘
+       │                                │
+       ▼                                ▼
+┌─────────────┐                 ┌─────────────┐
+│   Service   │────────────────>│ Appointment │
+│  (Serviço)  │                 │(Agendamento)│
+└─────────────┘                 └─────────────┘
+       │
+       │
+┌─────────────┐       ┌─────────────┐
+│BusinessHours│       │ BlockedTime │
+│  (Horários) │       │ (Bloqueios) │
+└─────────────┘       └─────────────┘
+```
+
+---
+
+## 🐳 Docker
+
+Para executar com Docker:
+
+```bash
+# Subir containers (Redis)
+docker-compose up -d
+
+# Verificar status
+docker-compose ps
+
+# Parar containers
+docker-compose down
+```
 
 ---
 
@@ -320,73 +345,29 @@ http://localhost:3001/docs
 
 ```bash
 # Desenvolvimento
-npm run dev              # Inicia API e Web em modo dev
-npm run dev:api          # Inicia apenas a API
-npm run dev:web          # Inicia apenas o Web
-
-# Banco de Dados
-npm run db:generate      # Gera o cliente Prisma
-npm run db:migrate       # Executa migrations
-npm run db:studio        # Abre o Prisma Studio
-npm run db:seed          # Popula o banco com dados de teste
+npm run dev           # Inicia API e Web
+npm run dev:api       # Inicia apenas API
+npm run dev:web       # Inicia apenas Web
 
 # Build
-npm run build            # Build de produção
-npm run build:api        # Build apenas da API
-npm run build:web        # Build apenas do Web
+npm run build         # Build de produção
 
-# Testes
-npm run test             # Executa testes
-npm run test:e2e         # Testes end-to-end
+# Banco de Dados
+npm run db:generate   # Gera cliente Prisma
+npm run db:migrate    # Executa migrations
+npm run db:push       # Sincroniza schema
+npm run db:studio     # Abre Prisma Studio
+npm run db:seed       # Popula dados de teste
+
+# Qualidade
+npm run lint          # Verifica código
 ```
-
----
-
-## 🔧 Configuração Avançada
-
-### Variáveis de Ambiente
-
-#### Backend (apps/api/.env)
-
-| Variável | Descrição | Exemplo |
-|----------|-----------|---------|
-| `DATABASE_URL` | URL de conexão PostgreSQL | `postgresql://user:pass@localhost:5432/db` |
-| `JWT_SECRET` | Chave secreta para tokens JWT | `minha-chave-super-secreta` |
-| `JWT_EXPIRES_IN` | Tempo de expiração do token | `7d` |
-| `REDIS_HOST` | Host do Redis | `localhost` |
-| `REDIS_PORT` | Porta do Redis | `6379` |
-| `RESEND_API_KEY` | API Key do Resend para emails | `re_xxxxx` |
-| `GOOGLE_CLIENT_ID` | Client ID do Google (opcional) | `xxxxx.apps.googleusercontent.com` |
-| `GOOGLE_CLIENT_SECRET` | Client Secret do Google (opcional) | `GOCSPX-xxxxx` |
-
-#### Frontend (apps/web/.env)
-
-| Variável | Descrição | Exemplo |
-|----------|-----------|---------|
-| `NEXT_PUBLIC_API_URL` | URL da API | `http://localhost:3001` |
-
----
-
-## 📖 Documentação Técnica
-
-Para informações mais detalhadas, consulte a pasta `/docs`:
-
-| Documento | Descrição |
-|-----------|-----------|
-| [01-ARCHITECTURE.md](./docs/01-ARCHITECTURE.md) | Arquitetura geral do sistema |
-| [02-DATABASE-MULTITENANCY.md](./docs/02-DATABASE-MULTITENANCY.md) | Banco de dados e multi-tenancy |
-| [03-CALENDAR-TIMEZONE.md](./docs/03-CALENDAR-TIMEZONE.md) | Gestão de calendário e fusos horários |
-| [04-NOTIFICATIONS.md](./docs/04-NOTIFICATIONS.md) | Sistema de notificações |
-| [05-METRICS-DASHBOARD.md](./docs/05-METRICS-DASHBOARD.md) | Métricas e dashboard |
-| [06-GOOGLE-CALENDAR.md](./docs/06-GOOGLE-CALENDAR.md) | Integração com Google Calendar |
-| [07-VALIDATIONS-EDGE-CASES.md](./docs/07-VALIDATIONS-EDGE-CASES.md) | Validações e casos especiais |
-| [08-ENVIRONMENT-CONFIG.md](./docs/08-ENVIRONMENT-CONFIG.md) | Configuração de ambiente |
 
 ---
 
 ## 🤝 Contribuindo
 
-Contribuições são bem-vindas! Siga os passos abaixo:
+Contribuições são bem-vindas! Para contribuir:
 
 1. Faça um Fork do projeto
 2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
@@ -394,16 +375,9 @@ Contribuições são bem-vindas! Siga os passos abaixo:
 4. Push para a branch (`git push origin feature/AmazingFeature`)
 5. Abra um Pull Request
 
-### Padrões de Código
-
-- Use TypeScript em todo o projeto
-- Siga as convenções do ESLint configurado
-- Escreva testes para novas funcionalidades
-- Mantenha a documentação atualizada
-
 ---
 
-## 📝 Licença
+## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
@@ -433,30 +407,28 @@ SOFTWARE.
 
 ---
 
-## 👨‍💻 Autor
-
-<div align="center">
+## 👤 Autor
 
 **Ryan Teodoro**
 
-[![GitHub](https://img.shields.io/badge/GitHub-RyanTeodoro2005-181717?style=for-the-badge&logo=github)](https://github.com/RyanTeodoro2005)
-
-</div>
+- GitHub: [@RyanTeodoro2005](https://github.com/RyanTeodoro2005)
 
 ---
 
 ## 🙏 Agradecimentos
 
-- [Next.js](https://nextjs.org/) pela incrível framework
-- [NestJS](https://nestjs.com/) pela arquitetura robusta
-- [Prisma](https://www.prisma.io/) pelo ORM fantástico
-- [Tailwind CSS](https://tailwindcss.com/) pelo sistema de estilos
-- [Vercel](https://vercel.com/) pela inspiração em developer experience
+- [NestJS](https://nestjs.com/) - Framework backend
+- [Next.js](https://nextjs.org/) - Framework frontend
+- [Prisma](https://www.prisma.io/) - ORM
+- [TailwindCSS](https://tailwindcss.com/) - Estilização
+- [Radix UI](https://www.radix-ui.com/) - Componentes
 
 ---
 
 <div align="center">
 
-⭐ **Se este projeto te ajudou, considere dar uma estrela!** ⭐
+**⭐ Se este projeto te ajudou, considere dar uma estrela!**
+
+Made with ❤️ by [Ryan Teodoro](https://github.com/RyanTeodoro2005)
 
 </div>
